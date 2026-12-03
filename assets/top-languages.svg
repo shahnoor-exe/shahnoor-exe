@@ -27,43 +27,43 @@
       <circle cx="6" cy="-4" r="4" fill="#3178C6"/>
       <text class="lang-name" x="18" y="0">TypeScript</text>
       <rect fill="#161B22" x="140" y="-8" width="180" height="8" rx="4"/>
-      <rect fill="#3178C6" x="140" y="-8" width="56.792935259543505" height="8" rx="4"/>
-      <text class="lang-pct" x="330" y="0">31.6%</text>
+      <rect fill="#3178C6" x="140" y="-8" width="55.8514956336833" height="8" rx="4"/>
+      <text class="lang-pct" x="330" y="0">31.0%</text>
     </g>
     <g transform="translate(20, 42)">
       <circle cx="6" cy="-4" r="4" fill="#3572A5"/>
       <text class="lang-name" x="18" y="0">Python</text>
       <rect fill="#161B22" x="140" y="-8" width="180" height="8" rx="4"/>
-      <rect fill="#3572A5" x="140" y="-8" width="34.640843802564575" height="8" rx="4"/>
-      <text class="lang-pct" x="330" y="0">19.2%</text>
+      <rect fill="#3572A5" x="140" y="-8" width="35.533031514252635" height="8" rx="4"/>
+      <text class="lang-pct" x="330" y="0">19.7%</text>
     </g>
     <g transform="translate(20, 64)">
       <circle cx="6" cy="-4" r="4" fill="#F1E05A"/>
       <text class="lang-name" x="18" y="0">JavaScript</text>
       <rect fill="#161B22" x="140" y="-8" width="180" height="8" rx="4"/>
-      <rect fill="#F1E05A" x="140" y="-8" width="33.33919392243054" height="8" rx="4"/>
-      <text class="lang-pct" x="330" y="0">18.5%</text>
+      <rect fill="#F1E05A" x="140" y="-8" width="34.11390268544033" height="8" rx="4"/>
+      <text class="lang-pct" x="330" y="0">19.0%</text>
     </g>
     <g transform="translate(20, 86)">
       <circle cx="6" cy="-4" r="4" fill="#00B4AB"/>
       <text class="lang-name" x="18" y="0">Dart</text>
       <rect fill="#161B22" x="140" y="-8" width="180" height="8" rx="4"/>
-      <rect fill="#00B4AB" x="140" y="-8" width="28.578031777393797" height="8" rx="4"/>
-      <text class="lang-pct" x="330" y="0">15.9%</text>
+      <rect fill="#00B4AB" x="140" y="-8" width="28.104302229495328" height="8" rx="4"/>
+      <text class="lang-pct" x="330" y="0">15.6%</text>
     </g>
     <g transform="translate(20, 108)">
       <circle cx="6" cy="-4" r="4" fill="#B07219"/>
       <text class="lang-name" x="18" y="0">Java</text>
       <rect fill="#161B22" x="140" y="-8" width="180" height="8" rx="4"/>
-      <rect fill="#B07219" x="140" y="-8" width="14.557648298019517" height="8" rx="4"/>
-      <text class="lang-pct" x="330" y="0">8.1%</text>
+      <rect fill="#B07219" x="140" y="-8" width="14.316330484378444" height="8" rx="4"/>
+      <text class="lang-pct" x="330" y="0">8.0%</text>
     </g>
     <g transform="translate(20, 130)">
       <circle cx="6" cy="-4" r="4" fill="#E34C26"/>
       <text class="lang-name" x="18" y="0">HTML</text>
       <rect fill="#161B22" x="140" y="-8" width="180" height="8" rx="4"/>
-      <rect fill="#E34C26" x="140" y="-8" width="5.358233093519902" height="8" rx="4"/>
-      <text class="lang-pct" x="330" y="0">3.0%</text>
+      <rect fill="#E34C26" x="140" y="-8" width="5.2694112543988565" height="8" rx="4"/>
+      <text class="lang-pct" x="330" y="0">2.9%</text>
     </g>
   </g>
 </svg>
