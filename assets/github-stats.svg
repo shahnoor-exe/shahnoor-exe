@@ -28,7 +28,7 @@
     
     <line class="divider" x1="140" y1="20" x2="140" y2="80"/>
     
-    <text class="metric-value" x="210" y="50" fill="#8B5CF6">0</text>
+    <text class="metric-value" x="210" y="50" fill="#8B5CF6">1</text>
     <text class="metric-label" x="210" y="75">Total Stars</text>
     
     <line class="divider" x1="280" y1="20" x2="280" y2="80"/>
